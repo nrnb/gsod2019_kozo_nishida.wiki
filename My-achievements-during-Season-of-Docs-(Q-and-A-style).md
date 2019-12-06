@@ -22,6 +22,10 @@ Yes, I added a document about "How to use this project in a Binder environment" 
 
 ## Did you contribute to the code as well as the documentation?
 
+It depends on the definition of "contribute".
+I reported some issues as listed in the following link, but I couldn't contribute by writing my own code.
+https://github.com/nrnb/gsod2019_kozo_nishida#issue-list-what-is-missing-in-cyrest-py2cytoscape-and-cytoscape-apps-stringapp-etc
+
 ## Did you improve the open source organization's contribution processes?
 
 ## Are there any metrics to quantify your improvements, such as increased page views or page satisfaction?
