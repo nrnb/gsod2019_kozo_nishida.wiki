@@ -1,5 +1,7 @@
 # Considering your original project plan, how close did you come to meeting all the goals you originally outlined?
 
+I achieved it about halfway. I originally outlined that I would create documentation for both the R and Python languages, but I could hardly do anything about the Python language.
+
 # On average, how many hours per week did you spend on your project during Season of Docs?
 
 
