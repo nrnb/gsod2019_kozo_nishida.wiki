@@ -33,3 +33,6 @@ The above knowledge about Binder is also used in the organization's repository l
 
 ## Are there any metrics to quantify your improvements, such as increased page views or page satisfaction?
 
+I think that is the number of stars and clones for this GitHub project.
+I didn't add a page view counter, but I'll add it in the future.
+
