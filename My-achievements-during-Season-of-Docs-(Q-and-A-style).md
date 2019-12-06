@@ -4,6 +4,7 @@ I achieved it about halfway. I originally outlined that I would create documenta
 
 # On average, how many hours per week did you spend on your project during Season of Docs?
 
+I think it's about 5~6 hours.
 
 # Comments about your achievements. Consider the following questions:
 
