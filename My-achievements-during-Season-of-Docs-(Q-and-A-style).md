@@ -28,5 +28,8 @@ https://github.com/nrnb/gsod2019_kozo_nishida#issue-list-what-is-missing-in-cyre
 
 ## Did you improve the open source organization's contribution processes?
 
+Yes.
+The above knowledge about Binder is also used in the organization's repository like https://github.com/cytoscape/cytoscape-automation to improve document reproducibility.
+
 ## Are there any metrics to quantify your improvements, such as increased page views or page satisfaction?
 
