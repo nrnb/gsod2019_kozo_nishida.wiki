@@ -13,7 +13,7 @@ I think it's about 5~6 hours.
 This is different from the **problem**, but I improved an unexpected **thing**.
 It is the integration of this project with [Binder](https://mybinder.org/).
 Running this project notebooks requires the launch of [Cytoscape Desktop](https://cytoscape.org/) and we thought it would be difficult to do it in a Binder environment.
-However, [with this setting](https://github.com/nrnb/gsod2019_kozo_nishida/tree/master/binder), anyone can test our notebooks without installing the requirement software for this project.
+But [with this setting](https://github.com/nrnb/gsod2019_kozo_nishida/tree/master/binder), anyone can test our notebooks without installing the requirement software for this project.
 
 ## Did you add needed docs that weren't on the original plan?
 
