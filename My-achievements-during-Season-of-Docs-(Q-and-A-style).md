@@ -18,6 +18,8 @@ This is a big thing to improve the document reproducibility.
 
 ## Did you add needed docs that weren't on the original plan?
 
+Yes, I added a document about "How to use this project in a Binder environment" (that was not on the original plan).
+
 ## Did you contribute to the code as well as the documentation?
 
 ## Did you improve the open source organization's contribution processes?
